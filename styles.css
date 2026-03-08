@@ -1,0 +1,124 @@
+
+/*
+@font-face{
+
+    src: url("Satuday Holiday.ttf");
+    font-family:abidjan;
+
+}*/
+
+body {
+    margin: 0;
+    text-align: center;
+    font-family: "Happy Monkey", system-ui;
+}
+
+#hero-section{
+    background-image: url(images/abidj.avif);
+    height: 400px;
+    background-size: cover;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;     
+}
+
+h1{
+    font-size: 45px;
+    background-color: #2793a4;
+    padding:10px 15px;
+    border-radius: 10px;
+    color: black;
+}
+
+p{
+    font-size: 20px;
+}
+
+h3{
+    color: black;
+      font-family: "Happy Monkey", system-ui;
+      font-size: 35px;
+}
+
+
+h4{
+    color: black;
+     font-family: "Happy Monkey", system-ui;
+      font-size: 25px;
+
+    }
+
+h2{
+
+     background: #2793a4;
+     font-family: "Happy Monkey", system-ui;
+     font-size: 30px;
+     color: black;
+     
+    
+     padding: 15px;
+     margin-bottom: 0px;
+  
+}
+
+.ab-headline2{
+    margin-top: 5px;
+    background:#3D5AAA;
+    color: white;
+    padding: 6px;
+    border-radius: 10px;
+}
+
+
+.activity{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    margin: 30px 20px;
+    padding: 0 10px;
+}
+
+#activity-section{
+    display: flex;
+    justify-content: space-around;  
+    background-color: #2793a4;
+    
+}
+
+.img-activity{
+    border-radius: 50%;
+    padding-top: 10px;
+    width: 150px;
+    height: 150px;  
+}
+
+#guide-section{
+
+   display: flex;
+   justify-content: space-around;
+   border-radius: 10px;
+   width: 600px;
+   margin:30px auto;
+   background-color: #2793a4;
+   height: 400px;
+   border-bottom: 3px solid ;
+ 
+}
+
+.guide{
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+    padding-right: 10px;
+}    
+
+#img-guide{
+   width: 250px;
+   height: 360px;
+   padding: 20px;
+}
